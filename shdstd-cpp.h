@@ -6,6 +6,7 @@
 #include <unordered_set>
 #include <algorithm>
 #include <sstream>
+#include <bitset>
 #include <vector>
 #include <stack>
 #include <tuple>
