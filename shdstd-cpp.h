@@ -8,6 +8,7 @@
 #include <sstream>
 #include <bitset>
 #include <vector>
+#include <array>
 #include <stack>
 #include <tuple>
 #include <utility>
